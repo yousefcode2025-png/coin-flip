@@ -1,0 +1,52 @@
+
+body {
+  background-color: #1a1a1a;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  margin: 0;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+button {
+  background-color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #499623;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 22px;
+}
+
+#scoreboard {
+  margin-top: 30px;
+  padding: 15px;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #262626;
+}
+#scoreboard h2 {
+  margin: 0 0 10px 0;
+  color: #ffffff;
+}
+#scoreboard p {
+  margin: 5px 0;
+  font-size: 20px;
+}
+
